@@ -21,27 +21,35 @@ function Home() {
                     className="homepage-ground-scene"
                     aria-hidden="true"
                 >
-                    <img
-                        className="homepage-animal homepage-hedgehog"
-                        src="/assets/homepage_pictures/hedgehog.png"
-                        alt=""
-                    />
+                    <div className="homepage-ground" />
 
                     <img
                         className="homepage-animal homepage-chameleon"
                         src="/assets/homepage_pictures/chameleon.png"
                         alt=""
                     />
+
+                    <img
+                        className="homepage-animal homepage-hedgehog"
+                        src="/assets/homepage_pictures/hedgehog.png"
+                        alt=""
+                    />
                 </div>
             </div>
 
             <section className="homepage-content">
-                <img
-                    className="homepage-bird"
-                    src="/assets/homepage_pictures/bird.png"
-                    alt=""
+                <div
+                    className="homepage-bird-scene"
                     aria-hidden="true"
-                />
+                >
+                    <div className="homepage-cloud" />
+
+                    <img
+                        className="homepage-bird"
+                        src="/assets/homepage_pictures/bird.png"
+                        alt=""
+                    />
+                </div>
 
                 <h1 className="homepage-title">
                     Welkom bij Scribbels Dierenverhaaltjes
@@ -78,12 +86,18 @@ function Home() {
                     </Link>
                 </div>
 
-                <img
-                    className="homepage-rabbit"
-                    src="/assets/homepage_pictures/rabbit.png"
-                    alt=""
+                <div
+                    className="homepage-rabbit-scene"
                     aria-hidden="true"
-                />
+                >
+                    <div className="homepage-rabbit-ground" />
+
+                    <img
+                        className="homepage-rabbit"
+                        src="/assets/homepage_pictures/rabbit.png"
+                        alt=""
+                    />
+                </div>
             </section>
         </section>
     );
