@@ -1,21 +1,143 @@
-.footer-container {
-    background-color: var(--accent-orange);
-    opacity: 80%;
-    color: var(--text);
-    padding: 0.2rem;
-    text-align: center;
-    line-height: 0.2;
+.footer {
+    width: 100%;
     margin-top: auto;
-}
-
-
-.footer-info,
-.footer-privacy,
-.footer-cookies{
-    margin-bottom: 0.1rem;
     background-color: var(--accent-orange);
+    color: var(--text);
+    font-family: inherit;
 }
 
-.footer-container p {
-    font-size: 0.8rem;
+.footer__content {
+    /* Widened the container boundaries so things fit on a single line */
+    width: min(1100px, calc(100% - 3rem));
+    margin: 0 auto;
+    padding: 0.5rem 0; /* Crushed vertical padding to the absolute minimum */
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.footer__column {
+    display: flex;
+    flex-direction: row; /* Aligns heading and items on the exact same line */
+    align-items: center;
+    gap: 1.2rem;
+    min-width: 0;
+}
+
+.footer__heading {
+    margin: 0;
+    color: var(--text);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    line-height: 1;
+    opacity: 0.9;
+    white-space: nowrap; /* Prevents text from breaking into two lines */
+}
+
+.footer__links {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row; /* Flattens list items horizontally */
+    gap: 1rem;
+    list-style: none;
+}
+
+.footer__links a {
+    display: inline-block;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.75rem;
+    opacity: 0.8;
+    line-height: 1;
+    white-space: nowrap;
+    transition: opacity 0.2s ease;
+}
+
+.footer__links a:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.footer__links a:focus-visible,
+.footer__email:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.footer__contact {
+    margin: 0;
+    display: flex;
+    flex-direction: row; /* Flattens contact info horizontally */
+    gap: 1.2rem;
+    font-style: normal;
+    align-items: center;
+}
+
+.footer__contact p,
+.footer__email {
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--text);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.footer__email {
+    text-decoration: none;
+    opacity: 0.8;
+    transition: opacity 0.2s ease;
+}
+
+.footer__email:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+.footer__contact p {
+    opacity: 0.8;
+}
+
+.footer__bottom {
+    padding: 0.35rem 2rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.06);
+    background-color: var(--color-secondary);
+}
+
+.footer__bottom p {
+    margin: 0;
+    font-size: 0.7rem;
+    line-height: 1;
+    text-align: center;
+    opacity: 0.7;
+}
+
+/* Elegant wrap fallback for tablets and mobile devices */
+@media (max-width: 850px) {
+    .footer__content {
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 0.75rem 0;
+    }
+
+    .footer__column {
+        flex-direction: column;
+        gap: 0.3rem;
+    }
+
+    .footer__links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.8rem;
+    }
+
+    .footer__contact {
+        gap: 0.8rem;
+    }
 }
